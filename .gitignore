@@ -1,0 +1,6 @@
+.DS_Store
+.env*
+*.psd
+*.aep
+*.MOV
+*.mov
